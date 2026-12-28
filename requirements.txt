@@ -1,0 +1,12 @@
+# Analytical package versions recorded by the source notebook (Python 3.12).
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+scikit-learn==1.6.1
+# Notebook tools (not version-pinned in the source)
+ipython
+ipykernel
+jupyterlab
+nbformat
+nbclient

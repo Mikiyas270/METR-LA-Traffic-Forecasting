@@ -1,0 +1,13 @@
+# Local environments and editor caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+# Local source data and generated artifacts (keep instructions)
+data/*
+!data/README.md
+results/*
+!results/README.md
